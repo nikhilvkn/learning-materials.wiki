@@ -14,5 +14,4 @@ code into a byte code and then executes it. Python is an interpreted language.
 We can download official python from here [Official Page](https://github.com/python/cpython)
 
 **Background Check:**
-
 When we execute a python script, it will get interpreted by python interpreter(cpython) to a byte code. This is almost near to machine code. It uses cpython vm to run this byte code and this code gets run on machine or mobile. This is how things work in the background
