@@ -11,7 +11,7 @@ round(3.9)      :[4]<br/>
 bin(5)          :[0b101]<br/> 
 int('0b101', 2) :[5]<br/>
 
-There is a thing called constants (writing in capital letters) in variable definition. They are not meant to be changed in program execution
+There is a thing called constants (writing in capital letters) in variable definition. They are not meant to be changed in program execution<br/>
 PIE = 3.14
 Variables should be in snake_case
 
