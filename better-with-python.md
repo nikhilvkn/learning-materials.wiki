@@ -29,3 +29,4 @@ print(f'Iam {name}') [this is called F string (recommended way)]
 print('hi {0}, you are {1} years old'.format(name, age))
 print('hi {0}, you are {1} years old'.format(new_name'Mr Nikhil', age=100))
 ```
+String slicing/indexing : `data[::-1]` reverses the string
