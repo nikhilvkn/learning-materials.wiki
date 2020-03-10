@@ -30,3 +30,6 @@ print('hi {0}, you are {1} years old'.format(name, age))
 print('hi {0}, you are {1} years old'.format(new_name'Mr Nikhil', age=100))
 ```
 String slicing/indexing : `data[::-1]` reverses the string
+
+Strings are immutable, we can change a string by assigning a new value to a whole string, not any index<br/>
+len() will start from `index[1]` not from `index[0]` like string indexing.
