@@ -1,17 +1,19 @@
 Here we discuss about basic fundamentals [version 1] in python programming
 
-**Data Types**<br/>
-There are 3 types of datatypes in python<br/>
-Fundamental data types - init, float, str, bool, list, dict, set, tuple, complex<br/>
-Custom types - classes<br/>
-Specialised types - modules<br/>
+**Data Types**
+There are 3 types of datatypes in python
+Fundamental data types - init, float, str, bool, list, dict, set, tuple, complex
+Custom types - classes
+Specialised types - modules
 
-**More Information**<br/> 
-round(3.9)      :[4]<br/>
-bin(5)          :[0b101]<br/> 
-int('0b101', 2) :[5]<br/>
+**More Information** 
+round(3.9)      : 4
+bin(5)          : 0b101 
+int('0b101', 2) : 5
 
-There is a thing called constants (writing in capital letters) in variable definition. They are not meant to be changed in program execution<br/>
+There is a thing called constants (writing in capital letters) in variable definition. They are not meant to be changed in program execution
 PIE = 3.14
 Variables should be in snake_case
 
+Augmented assignment operator : data += 2 
+Long String : contents in '''data'''
