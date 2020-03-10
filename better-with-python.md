@@ -1,4 +1,3 @@
-**Basic Fundamentals**<br/>
 Here we discuss about basic fundamentals [version 1] in python programming
 
 **Data Types**<br/>
@@ -7,10 +6,10 @@ Fundamental data types - init, float, str, bool, list, dict, set, tuple, complex
 Custom types - classes<br/>
 Specialised types - modules<br/>
 
-**More Information**<br/>
-round(3.9) [4]<br/>
-bin(5) [0b101]<br/>
-int('0b101', 2) [5]<br/>
+**More Information**<br/> 
+round(3.9)      :[4]<br/>
+bin(5)          :[0b101]<br/> 
+int('0b101', 2) :[5]<br/>
 
 There is a thing called constants (writing in capital letters) in variable definition. They are not meant to be changed in program execution
 PIE = 3.14
