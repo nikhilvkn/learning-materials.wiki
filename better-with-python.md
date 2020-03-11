@@ -32,4 +32,14 @@ print('hi {0}, you are {1} years old'.format(new_name'Mr Nikhil', age=100))
 String slicing/indexing : `data[::-1]` reverses the string
 
 Strings are immutable, we can change a string by assigning a new value to a whole string, not any index<br/>
-len() will start from `index[1]` not from `index[0]` like string indexing.
+`len()` will start from `index[1]` not from `index[0]` like string indexing.
+
+**Data structures** <br/>
+Every time we slice a list, we are creating a new copy of list<br/>
+`basket.pop()` method by default removes an item from end of list. If given an index, removes from index. It removes from list and also, it returns what it is deleted. `basket.pop(4)`. `basket.remove(4)` removes the first occurrence of 4 in list. <br/>
+`basket.clear()` everything from list, makes it empty<br/>
+
+`sorted.basket()` creates a new copy of list other than modifying existing one like `basket.sort()`.
+`basket.reverse()`. list slicing creates a new list `basket[::-1]`
+
+
