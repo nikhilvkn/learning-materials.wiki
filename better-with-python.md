@@ -42,4 +42,4 @@ Every time we slice a list, we are creating a new copy of list<br/>
 `sorted.basket()` creates a new copy of list other than modifying existing one like `basket.sort()`.
 `basket.reverse()`. list slicing creates a new list `basket[::-1]`
 
-
+Dictionary keys should be immutable. I can have numbers, boolean, but not list
